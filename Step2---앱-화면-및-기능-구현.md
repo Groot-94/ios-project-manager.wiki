@@ -6,6 +6,17 @@
 - Project를 생성 및 수정화면 구현
 - Model의 Project CRUD를 뷰와 연결
 - Data에 맞춰 뷰 상세 화면 구현
+### 📍 화면구성
+||
+|:---:|
+|프로젝트 추가 화면||
+| <img src = "https://i.imgur.com/IHQMv8X.gif" width="800" height="500">|
+|프로젝트 상태 이동 화면||
+| <img src = "https://i.imgur.com/i74yEzg.gif" width="800" height="500">|
+|프로젝트 편집 화면||
+| <img src = "https://i.imgur.com/Ay55tR5.gif" width="800" height="500">|
+|프로젝트 삭제 화면||
+| <img src = "https://i.imgur.com/iUfo9mg.gif" width="800" height="500">|
 ## 📌 테스트 방법
 - 아이패드 시뮬레이터를 사용하여 테스트합니다.
 ## 📌 리뷰 노트
