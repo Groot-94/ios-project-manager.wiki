@@ -11,7 +11,7 @@
 ### fireStore VS RealTime DataBase
 - 아래의 사이트에서 여러가지 케이스를 비교 후 이번 프로젝트의 방향에 맞게 RealTime DataBase를 선택했습니다.
 - [결정을 위한 참고자료](https://firebase.google.com/docs/firestore/rtdb-vs-firestore)
-### 아키텍쳐 선정에 고민이 됩니다.
+### 아키텍쳐 선택을 고민했습니다.
 - 리뷰를 받을 수 있는 마지막이기 때문에 아직은 생소한 MVVM을 사용해서 MVVM에 대한 이해를 위해 리뷰를 받는게 좋을지, MVC 패턴에 대해 조금 더 심도있게 접근해서 MVC를 확실히 하고 또 한계점이 있다면 그 부분을 느낄 수 있도록 리뷰를 받는게 좋을지에 대한 고민을 했습니다.
 
 ## Local DB
@@ -84,3 +84,13 @@
 - **이 앱의 요구기능에 적절한 선택인가?**
     - `실시간으로 DataBase를 조작할 수 있다.`
     - `Remote DB로 사용이 가능할 것 같습니다.`
+---
+- 어떤 아키텍처를 사용할지 고민했을때 이번 프로젝트에서 MVVM을 사용해야하는 명확한 이유를 아직은 찾지 못해서 일단 MVC를 사용해보고 추후에 문제점이나 MVVM 아키텍처로 사용해야 한다고 생각이 들면 Refactoring 하는 방향으로 진행하기로 결정했습니다.
+
+- 최종적으로 선택한 기술스택은 아래와 같습니다.
+
+UI | Local DB | Remote DB | 아키텍처 | 비동기 이벤트 처리
+-- | -- | -- | -- | --
+UIKit | Core Data | firebase | MVC | GCD or Operation
+
+</li></ul>
