@@ -1,21 +1,22 @@
 # Step1 - 기술스택 선정
-## 최종 선택
+## 📌 최종 선택
 - 최종적으로 선택한 기술스택은 아래와 같습니다.
-    | UI    | Local DB  | Remote DB | 아키텍처 | 비동기 이벤트 처리 |
-    | ----- | --------- | --------- | -------- | --- |
-    | UIKit | Core Data | firebase  | MVC or MVVM    | GCD or Operation|
 
-## 고민한 내용
-### SQLite는 CoreData 프레임워크로 쉽게 사용할 수 있기 때문에 고민이 없었지만, Realm과 비교했을때 성능상으로 Realm이 더 좋게 느껴져서 고민을 했습니다.
+UI | Local DB | Remote DB | 아키텍처 | 비동기 이벤트 처리
+-- | -- | -- | -- | --
+UIKit | Core Data | firebase | MVC | GCD or Operation
+
+## 📌고민한 내용
+### 📍 SQLite는 CoreData 프레임워크로 쉽게 사용할 수 있기 때문에 고민이 없었지만, Realm과 비교했을때 성능상으로 Realm이 더 좋게 느껴져서 고민을 했습니다.
 - 결론적으로 CoreData가 first party이기 때문에 더 기본이라고 생각을 하게되었고 기존에 배웠던 CoreData를 프레임워크화 해보고 싶어서 CoreData를 사용하려고 합니다.
-### fireStore VS RealTime DataBase
+### 📍 fireStore VS RealTime DataBase
 - 아래의 사이트에서 여러가지 케이스를 비교 후 이번 프로젝트의 방향에 맞게 RealTime DataBase를 선택했습니다.
 - [결정을 위한 참고자료](https://firebase.google.com/docs/firestore/rtdb-vs-firestore)
-### 아키텍쳐 선택을 고민했습니다.
+### 📍 아키텍쳐 선택을 고민했습니다.
 - 리뷰를 받을 수 있는 마지막이기 때문에 아직은 생소한 MVVM을 사용해서 MVVM에 대한 이해를 위해 리뷰를 받는게 좋을지, MVC 패턴에 대해 조금 더 심도있게 접근해서 MVC를 확실히 하고 또 한계점이 있다면 그 부분을 느낄 수 있도록 리뷰를 받는게 좋을지에 대한 고민을 했습니다.
 
-## Local DB
-### SQLite
+## 📌 Local DB
+### 📍 SQLite
 - **하위 버전 호환성에는 문제가 없는가?**
     - `iOS에 기본으로 탑재가 되어 있기 때문에 호환성에 문제없음.`
 - **안정적으로 운용 가능한가?**
@@ -33,7 +34,7 @@
 
 [sqlite 홈페이지](https://sqlite.org/index.html)
 
-### CoreData
+### 📍 CoreData
 - **하위 버전 호환성에는 문제가 없는가?**
     - `iOS 3.0이상 사용가능`
 - **안정적으로 운용 가능한가?**
@@ -50,7 +51,7 @@
 
 [Core Data 공식문서](https://developer.apple.com/documentation/coredata)
 
-### Realm
+### 📍 Realm
 - **하위 버전 호환성에는 문제가 없는가?**
     - `엑스코드 버전 12.4 이상, macOS 10.15.4 이상.`
     - `iOS 13.0의 이상.`
@@ -67,10 +68,10 @@
 
 [Realm 홈페이지](https://realm.io/)
 
-## Remote DB
-### MangoDB, iCloud, DropBox
+## 📌 Remote DB
+### 📍 MangoDB, iCloud, DropBox
 - 유료이기 때문에 현재 상황과는 맞지 않다고 생각해서 선택하지 않았습니다.
-### Firebase 
+### 📍 Firebase 
 - **하위 버전 호환성에는 문제가 없는가?**
     - `iOS 10 이상 지원`
 - **안정적으로 운용 가능한가?**
@@ -87,10 +88,6 @@
 ---
 - 어떤 아키텍처를 사용할지 고민했을때 이번 프로젝트에서 MVVM을 사용해야하는 명확한 이유를 아직은 찾지 못해서 일단 MVC를 사용해보고 추후에 문제점이나 MVVM 아키텍처로 사용해야 한다고 생각이 들면 Refactoring 하는 방향으로 진행하기로 결정했습니다.
 
-- 최종적으로 선택한 기술스택은 아래와 같습니다.
 
-UI | Local DB | Remote DB | 아키텍처 | 비동기 이벤트 처리
--- | -- | -- | -- | --
-UIKit | Core Data | firebase | MVC | GCD or Operation
 
 </li></ul>
