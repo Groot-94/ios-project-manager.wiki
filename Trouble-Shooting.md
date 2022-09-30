@@ -17,4 +17,13 @@ It's an internal issue (could be considered a bug) with the Input Assistant View
 - 자동완성 뷰 내부에서 생기는 문제라는 글을 보고 텍스트 뷰에 **textView.autocorrectionType = .no** 옵션을 추가하여 경고창이 뜨지 않도록 했습니다.
 
 [참고사이트](https://stackoverflow.com/questions/61687035/swift-textfields-always-show-layout-constraint-error)
-
+## 🔗 Network 연결을 끊은 상태에서 경고창이 나타난 후 재연결 시 경고창이 또 나타나는 문제.
+```swift
+if path.status == .unsatisfied {
+                DispatchQueue.main.async {
+                    self?.showNetworkUnsatisfiedAlert()
+                }
+            }
+```
+- 위와 같이 '.unsatisfied' 상태일때 경고창을 실행하도록 했지만 네트워크를 다시 연결한 시점에서 경고창이 한번 더 실행되는 문제가 있었습니다.
+- 아직까지는 정확한 원인을 확인하지 못 했습니다..
