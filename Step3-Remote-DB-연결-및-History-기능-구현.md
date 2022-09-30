@@ -1,5 +1,5 @@
 ## 📌 배경
-- 프로젝트를 관리 할 수 있는 앱 구현
+- 네트워크 DB를 사용하여 사용자의 데이터를 동기화 하고 History 기능을 구현해 수정 기록을 확인 할 수 있도록 구성
 ## 📌 작업 내용
 - 네트워크를 통해 데이터를 관리 할 수 있는 FirebaseManager 구현
 - FirebaseManager를 객체로 사용해 ProjectRepository 프로토콜을 채택한 firebaseRepository 구현
